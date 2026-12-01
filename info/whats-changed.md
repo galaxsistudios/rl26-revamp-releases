@@ -483,10 +483,6 @@ playing online with a modded game risks your account. The Online box (and Pro Te
 invites are cancelled with a message. You can still browse and download Academy content. Before you **upload**
 anything, the Revamp warns you that it may include kits, logos or players other people don't have.
 
-**Offline mode.** If Big Ant's servers are down and the game can't sign in, tick **Offline mode** in the launcher. The
-game then skips the sign-in and goes to the main menu. Academy > Community is locked until you untick it (see the
-[FAQ](faq.md#i-cant-sign-in-big-ants-servers-are-down)).
-
 ## The optional Rugby 25 Expansion
 
 If you own **Rugby 25** on Steam, the launcher can add the Rugby 25 Expansion. It's converted on your PC from your own

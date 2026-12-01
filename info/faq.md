@@ -101,10 +101,11 @@ up where it stopped.
 
 ### I can't sign in: Big Ant's servers are down
 
-Tick **Offline mode** in the launcher (you need the launcher from release 0.0.6 or later), then start the game. It
-skips Big Ant's sign-in and goes straight to the main menu. While it's on, **Academy > Community** is locked, because
-downloads and uploads need the servers. Untick it when the servers are back. Without the new launcher, set
-`offline_mode = true` in `rl26_revamp.ini` in the game folder.
+The game needs to sign in to Big Ant's servers, the same as without the Revamp, so you'll have to wait until they're
+back. The Revamp's old **Offline mode** has been removed because matches don't work properly without signing in: the
+screen can turn bright white, the controls can stop, or the game can close.
+
+Until you have release 0.0.14, make sure **Offline mode** is unticked in the launcher, then restart the game.
 
 ### How do I go back to the stock game?
 
