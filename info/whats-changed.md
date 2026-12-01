@@ -25,6 +25,8 @@ whatever you care about most.
 - [Menus and look](#menus-and-look)
 - [Graphics](#graphics)
 - [Online](#online)
+- [Player-made mods](#player-made-mods)
+- [The optional Live animations](#the-optional-live-animations)
 - [The optional Rugby 25 Expansion](#the-optional-rugby-25-expansion)
 
 > **Where are all the settings?** Most gameplay changes can be tuned in **Academy > Custom Difficulties**. Edit a
@@ -180,6 +182,8 @@ Wet-Weather Plan, Wind on Kicks and Wind on Goal Kicks.
 - **Field goals** get a single whistle instead of two whistles and a "Try!" call.
 - **Professional fouls.** Holding down the tackler who ended a line break is a penalty and a sin bin (see
   [Discipline](discipline-system.md#professional-fouls-after-a-line-break)).
+- **Touch restarts.** In the NRL and NRLW, a kick or carry into touch restarts with a play-the-ball instead of a scrum.
+- **Illegal tackles** are an instant penalty, with the sin bin or send-off straight after.
 - **Ball into touch.** Instead of a referee cutscene, the player who last touched it plays a short reaction.
 
 ## The CPU (AI)
@@ -292,7 +296,6 @@ career to get everything below.
 ## Play Now
 
 - **Season.** Choose Today, Summer, Autumn, Winter or Spring. It sets the sun, so night matches get a proper night sky.
-- **Roof.** At Marvel Stadium, play with the roof open or closed.
 - **Match Settings has four tabs** (L1 / R1): **General** (including **Finals**: play it as a Grand Final),
   **Time & Weather**, **Officiating** (choose the referee and touch judges, and how kick-off is decided: coin toss,
   random or your choice), and **Visuals** (field markings, ball, scoreboard, referee jersey, commentary, trophy and
@@ -406,9 +409,8 @@ career to get everything below.
 
 ## Stadiums and the pitch
 
-- **Six new stadiums.** The Melbourne Cricket Ground, Marvel Stadium, The Gabba, Adelaide Oval, Forsyth Barr Stadium
-  and Yarrow Stadium are in Stadium Select, each with its own crowd, pitch-side boards and menu images. The launcher
-  fetches them during the update (about 520 MB).
+- **Three new stadiums.** Adelaide Oval, Forsyth Barr Stadium and Yarrow Stadium are in Stadium Select, each with its
+  own crowd, pitch-side boards and menu images. The launcher fetches them during the update (about 110 MB).
 - **Realistic grass.** Broadcast-green turf, winter ryegrass at cold grounds, couch grass in the tropics and tired
   turf at suburban parks.
 - **Field markings.** NRL-style sponsor markings and round branding on the grass, set automatically in career.
@@ -459,8 +461,8 @@ career to get everything below.
   their club's kit.
 - **Revamp theme.** Flat dark panels and Revamp blue across the menus (your club's colours in career).
 - **New pause menu** with the score and scorers.
-- **Animated boot intro and start screen.** To boot straight to the main menu, set `skip_intro = true` in
-  `rl26_revamp.ini`, or tick "Skip the boot splash screens" in the launcher.
+- **Animated boot intro and start screen.** To boot straight to the main menu, tick "Skip the boot splash screens" in
+  the launcher.
 - **PlayStation button prompts** if a PlayStation pad is plugged in before you press Play (or choose in the launcher).
 - **Your team's ball** on the main menu, and an **Academy Balls** box.
 - **Version label.** Under the game's version number, the main menu shows which Revamp release you're on.
@@ -483,9 +485,27 @@ playing online with a modded game risks your account. The Online box (and Pro Te
 invites are cancelled with a message. You can still browse and download Academy content. Before you **upload**
 anything, the Revamp warns you that it may include kits, logos or players other people don't have.
 
+## Player-made mods
+
+Open **Mods...** in the launcher to add other players' work as zips: match balls, emblems, sponsor logos, team and
+referee kits, and fan gear. Add a zip, tick the ones you want and click **Apply**. **Get a template...** gives you a
+starting point to make your own. Only add mods from people you trust.
+
+## The optional Live animations
+
+Click **Add the animations** in the launcher to download tackles, big hits, fends and celebrations from Rugby League
+Live 1, 2 and 3 (about 26 MB). They're mixed in with Rugby League 26's own, and used with permission from Big Ant
+Studios.
+
+- **How often they play** is set in the launcher: **Settings > Game settings... > Animations**, or with the Legacy
+  Tackles slider in a custom difficulty. It starts at 70 out of 100.
+- They don't work together with the Rugby 25 Expansion yet. Remove one to use the other.
+- **Remove the animations** takes them out again.
+
 ## The optional Rugby 25 Expansion
 
-If you own **Rugby 25** on Steam, the launcher can add the Rugby 25 Expansion. It's converted on your PC from your own
+If you own **Rugby 25** on Steam, the launcher can add the Rugby 25 Expansion. Steam must be running, and signed in to
+the account that owns it. It's converted on your PC from your own
 copy. It adds:
 
 - about 100 extra tackle animations, plus new high shots, big fends, sidesteps, bumps and in-goal tackles;

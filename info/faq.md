@@ -91,12 +91,11 @@ files**, which puts the game back to the new version's files. Then it sets aside
 installs over the new files. Your saves are backed up first. Each Revamp release keeps Big Ant's changes from the game
 update alongside its own.
 
-Release 0.0.13 supports Rugby League 26 version 1.0.6004 (19 November 2026).
+Release 0.0.14 supports Rugby League 26 version 1.0.6004 (19 November 2026).
 
 ### The update is downloading stadiums. Is that normal?
 
-Yes. Since release 0.0.8, the new stadiums are a separate download of about 520 MB that happens during the install or
-update. You only need it once, until the stadiums change. If your connection drops, run the update again and it picks
+Yes. The new stadiums are a separate download of about 110 MB that happens during the install or update. You only need it once, until the stadiums change. If your connection drops, run the update again and it picks
 up where it stopped.
 
 ### I can't sign in: Big Ant's servers are down
@@ -105,7 +104,11 @@ The game needs to sign in to Big Ant's servers, the same as without the Revamp, 
 back. The Revamp's old **Offline mode** has been removed because matches don't work properly without signing in: the
 screen can turn bright white, the controls can stop, or the game can close.
 
-Until you have release 0.0.14, make sure **Offline mode** is unticked in the launcher, then restart the game.
+It was removed in release 0.0.14. On an older release, untick **Offline mode** in the launcher and restart the game.
+
+### Where did the MCG, Marvel Stadium and the Gabba go?
+
+They were removed in release 0.0.14. Saves that use them still load, with another ground in their place.
 
 ### How do I go back to the stock game?
 
@@ -158,6 +161,7 @@ To play online, use **Revert to vanilla** first.
 | Match options (referees, kick-off, ball, markings, crowd) | **Play Now > Match Settings** |
 | Training drills | **Play > Training Mode** |
 | Button icons and skipping the intro | The launcher's settings |
+| Live animations, coaches' box, training gains, lighting and more | The launcher: **Settings > Game settings...** (with the game closed) |
 
 Custom difficulty settings only apply when you **play on that custom difficulty**. The preset difficulties use the
 Revamp defaults. See [Turning it up, down or off](discipline-system.md#turning-it-up-down-or-off).
@@ -201,7 +205,8 @@ Yes, but only in Blobset Tools' **Mod Loader mode**. Don't use its other modes w
 ### What's the Rugby 25 Expansion?
 
 An optional add-on for players who also own **Rugby 25** on Steam. It adds Rugby 25's tackles, celebrations, tunnel
-walks and referee moments, converted on your PC from your own copy. The launcher shows **Add the expansion** when
+walks and referee moments, converted on your PC from your own copy. Only a Steam copy works, and Steam must be running
+and signed in to the account that owns it. The launcher shows **Add the expansion** when
 Rugby 25 is installed, and **Remove** takes it out again. See
 [What the Revamp Changes](whats-changed.md#the-optional-rugby-25-expansion).
 
