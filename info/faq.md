@@ -95,7 +95,7 @@ Release 0.0.14 supports Rugby League 26 version 1.0.6004 (19 November 2026).
 
 ### The update is downloading stadiums. Is that normal?
 
-Yes. The new stadiums are a separate download of about 110 MB that happens during the install or update. You only need it once, until the stadiums change. If your connection drops, run the update again and it picks
+Yes. The new stadiums are a separate download of about 520 MB that happens during the install or update. You only need it once, until the stadiums change. If your connection drops, run the update again and it picks
 up where it stopped.
 
 ### I can't sign in: Big Ant's servers are down
@@ -108,7 +108,8 @@ It was removed in release 0.0.14. On an older release, untick **Offline mode** i
 
 ### Where did the MCG, Marvel Stadium and the Gabba go?
 
-They were removed in release 0.0.14. Saves that use them still load, with another ground in their place.
+They were removed in release 0.0.14 and are back from release 0.0.15, in the stadium download the launcher fetches
+during the update.
 
 ### How do I go back to the stock game?
 

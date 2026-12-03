@@ -350,7 +350,10 @@ career to get everything below.
   the OVR.
 - **Randomise appearance.** The appearance editors have a Randomise button.
 - **Kicking tee colour.** Player editor > Appearance > Accessories > Kicking Tee.
-- **12 patterned headgear designs** (lightning, tiger, tribal, camo, flames and more).
+- **Headgear patterns.** 20 designs on every headgear (lightning, tiger, tribal, camo, flames, Halftone and five from
+  Rugby League Live 4), a new **Honeycomb** headgear, and **Fit** sliders to size and place it (player editor >
+  Appearance > Headgear / Pattern).
+- **Jersey patterns.** 68 extra patterns for tops, shorts and socks in Create Jersey.
 - **Custom difficulties** can be exported and imported as files (Square).
 - **Clear Academy Data.** Press Y / Triangle on the Academy row to bulk-delete or reset Academy content. It asks first
   and can't be undone.
@@ -363,6 +366,7 @@ career to get everything below.
 
 ## Broadcast presentation
 
+- **Live 2 Broadcast camera.** An extra Gameplay Camera option, based on Rugby League Live 2's broadcast camera.
 - **Match momentum.** A Momentum tab on the match report shows the game's swings and key events, with a momentum graph
   during the match.
 - **TRY CONFIRMED.** Try replays show a badge in the bottom right.
@@ -403,14 +407,17 @@ career to get everything below.
   at Grand Finals, finals, Magic Round and Las Vegas. Turn songs on or off per club in **Settings > Audio > Manage
   Music** (press Square on a row to preview).
 - **Try songs** for the Broncos and Roosters.
+- **Classic stadium music.** 20 try and run-out tracks from the older Rugby League games are mixed in with the game's
+  own. Club songs still come first.
 - **NRL siren** at half time and full time (UK grounds keep their own).
 - **Menu music playlists.** Choose **Non-Copyrighted (Stream Safe)** (the default) or **Copyrighted** footy anthems in
   **Settings > Audio > Manage Music**, and switch tracks on or off.
 
 ## Stadiums and the pitch
 
-- **Three new stadiums.** Adelaide Oval, Forsyth Barr Stadium and Yarrow Stadium are in Stadium Select, each with its
-  own crowd, pitch-side boards and menu images. The launcher fetches them during the update (about 110 MB).
+- **New stadiums.** Adelaide Oval, Forsyth Barr Stadium, Yarrow Stadium, the MCG, Marvel Stadium (roof open or
+  closed) and the Gabba are in Stadium Select, each with its own crowd, pitch-side boards and menu images. The launcher
+  fetches them during the install or update (about 520 MB).
 - **Realistic grass.** Broadcast-green turf, winter ryegrass at cold grounds, couch grass in the tropics and tired
   turf at suburban parks.
 - **Field markings.** NRL-style sponsor markings and round branding on the grass, set automatically in career.
@@ -442,7 +449,8 @@ career to get everything below.
   heading. Each kit is credited to its creator there and on the About page.
 - **Unreleased kits stay hidden** (like the game's new Disruptors and Inferno Pro Team kits) until they're released.
 - **New kits:** Catalans Dragons 2027 home and away, Queensland Maroons 2027 home, Bradford Bulls 2027 home and away,
-  St Helens 2027 away, and the Rabbitohs 2014 home jersey in the Kit Library.
+  St Helens 2027 away, Titans 2027 away and heritage, NSW Blues 2027 home (men's and women's), Wigan charity, Cowboys
+  away, Hull FC lilac and Giants away, and the Rabbitohs 2014 home jersey in the Kit Library.
 - **Team Logo on kits.** The jersey editor's logo picker has a **Team Logo** that puts the club's emblem on the kit
   and follows it if you change the emblem; sponsor and club emblem logos can go on kits too. Editing a kit, **Start**
   puts the club's colours in the colour picker.
@@ -499,7 +507,11 @@ Studios.
 
 - **How often they play** is set in the launcher: **Settings > Game settings... > Animations**, or with the Legacy
   Tackles slider in a custom difficulty. It starts at 70 out of 100.
-- They don't work together with the Rugby 25 Expansion yet. Remove one to use the other.
+- **Roll tackles** from Rugby League (2003) and Rugby League 3 (Wii): side rolls, Barrelled rolls, try-line tackles
+  and rolls into touch, anywhere on the field. A roll that drops the ball carrier on their head is illegal: a penalty,
+  and the sin bin depending on the tackler's discipline. Set how often they happen with the **Roll Tackles** and
+  **Roll Into Touch** sliders in a custom difficulty.
+- They work together with the Rugby 25 Expansion.
 - **Remove the animations** takes them out again.
 
 ## The optional Rugby 25 Expansion
