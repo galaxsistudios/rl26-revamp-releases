@@ -72,6 +72,12 @@ the game folder.
 Open the launcher again. It offers **Resume install**, which carries on from where it stopped. If a newer release is
 out, take the update first, then resume. If it keeps stopping at the same place, send a [bug report](#how-do-i-report-a-bug).
 
+### My C: drive is full. Can the Revamp go on another drive?
+
+Yes. The Revamp keeps its own files on C: even when the game is on another drive. In the launcher (version 0.0.16 or
+newer), use the **Revamp Files** card to move them to another drive. If an install stops with "No space left on
+device", that's the fix. Choosing C: again moves them back.
+
 ### How do I update?
 
 Open the launcher. When a new release is out it offers an **Update**: it downloads only the changed files, re-runs

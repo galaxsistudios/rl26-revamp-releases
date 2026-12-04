@@ -168,6 +168,8 @@ Wet-Weather Plan, Wind on Kicks and Wind on Goal Kicks.
   past it, sprints on changeovers, follows line breaks and sets up properly at scrums and goal kicks. Touch judges
   stay on their touchlines. The referee also gives the "last tackle" signal and blows the whistle at every break.
 - **Offside team-mates.** Kicking the ball into a team-mate who is in front of the kicker is always a penalty.
+- **Quick tap.** After a penalty that isn't for foul play, you can take a quick tap and play on straight away. The CPU
+  takes them too.
 - **Ruck interference** outside the defending team's 40 m line gives six again, and defenders keep clear of the dummy
   half.
 - **Goal-line contests** are decided before the ball is grounded. Lose one and the ball is jolted loose.
@@ -260,6 +262,8 @@ career to get everything below.
 - **Random draws and players.** On career setup: Draw (Default / Randomly Generated), Randomize Players (Off / Set
   Random / True Random), Keep Players To Same League and Randomize Loyalty.
 - **Grand Finals on Sunday.** The NRL Grand Final is on Sunday at 19:30 and the NRLW one at 15:55 (stock: Friday).
+- **Super League 2027.** 15 clubs, the real 2027 draw and top-7 play-offs, plus the real 2027 Championship draw and
+  the 2027 World Club Challenge.
 - **The State Championship.** The QLD Cup winner plays the NSW Cup winner on Grand Final day at 13:00. The calendar
   shows it as TBC v TBC until both cups are decided.
 - **The international calendar.** World Cups every four years. In between: the **Pacific Cup**, the **Pacific Bowl**,
@@ -301,6 +305,7 @@ career to get everything below.
   random or your choice), and **Visuals** (field markings, ball, scoreboard, referee jersey, commentary, trophy and
   crowd, as picture tiles). Visuals also has **LED Boards**, **Goal Posts** and **Corner Posts** tiles: pick the
   sponsor playlist and the post pads for the match.
+- **Start begins the match** from any Match Settings tab or page.
 - **Finals trophies.** Each competition's final uses its real trophy (NSW Cup and both World Cups included), and the
   trophy picker has more to choose from. In World Cup and Pacific finals, both teams walk out together.
 - **Match Ball list** with a 3D preview of each ball, including the ones you design in the Academy.
@@ -354,6 +359,10 @@ career to get everything below.
   Rugby League Live 4), a new **Honeycomb** headgear, and **Fit** sliders to size and place it (player editor >
   Appearance > Headgear / Pattern).
 - **Jersey patterns.** 68 extra patterns for tops, shorts and socks in Create Jersey.
+- **Boot designs.** 12 boot designs (player editor > Appearance > Feet > Design). Press **R3** to zoom in on the boots.
+- **Headgear logos.** Up to 4 of your Logo Creator or FanHub logos on headgear (player editor > Appearance >
+  Headgear): move, size, rotate and flip each one, like jersey logos. Sponsor and club emblem pictures don't show on
+  headgear yet.
 - **Custom difficulties** can be exported and imported as files (Square).
 - **Clear Academy Data.** Press Y / Triangle on the Academy row to bulk-delete or reset Academy content. It asks first
   and can't be undone.
@@ -370,6 +379,8 @@ career to get everything below.
 - **Match momentum.** A Momentum tab on the match report shows the game's swings and key events, with a momentum graph
   during the match.
 - **TRY CONFIRMED.** Try replays show a badge in the bottom right.
+- **Try close-ups.** When a try is scored, the camera cuts to close shots of the try scorer and the player who set it
+  up, then to the crowd celebrating behind the posts.
 - **Finals change rooms.** The change room scenes now appear in about half of regular matches.
 - **NRL-style scoreboard** with crests, the half, the clock and a tackle counter. Animated try, sin bin, send-off, on
   report and interchange banners, and a TV-style stat banner during play. The player plate, interchange screen,
@@ -437,6 +448,9 @@ career to get everything below.
 - **Fans wear their team's jerseys and merch:** tees, polos, hoodies, scarves, caps and beanies, current and classic.
   At Grand Finals the glowing wristbands light up in team colours.
 - **Fans wave team flags.**
+- **A crowd that follows the match.** Each team's fans react to how their side is going, cheers and groans come in
+  quicker, and losing fans start leaving early in a blowout.
+- **Custom clubs' fans** wave flags in the club's colours.
 - **Crowd Variance** (Settings > Graphics) sets how much variety there is. High uses more video memory.
 - **Fangear Library** (Academy club > Uniforms, third tab) lets you switch individual fan designs on or off, and
   preview them on a fan.
@@ -450,7 +464,10 @@ career to get everything below.
 - **Unreleased kits stay hidden** (like the game's new Disruptors and Inferno Pro Team kits) until they're released.
 - **New kits:** Catalans Dragons 2027 home and away, Queensland Maroons 2027 home, Bradford Bulls 2027 home and away,
   St Helens 2027 away, Titans 2027 away and heritage, NSW Blues 2027 home (men's and women's), Wigan charity, Cowboys
-  away, Hull FC lilac and Giants away, and the Rabbitohs 2014 home jersey in the Kit Library.
+  away, Hull FC lilac and Giants away, QLD Cup 2026 home and away kits for 14 clubs, York Knights and Melbourne Storm
+  2027 kits, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
+  jersey in the Kit Library. Fans in the crowd wear the 2027 kits.
+- **Betting sponsors are back** on the stock jerseys, and on the Dolphins, Roosters and Knights 2027 kits.
 - **Team Logo on kits.** The jersey editor's logo picker has a **Team Logo** that puts the club's emblem on the kit
   and follows it if you change the emblem; sponsor and club emblem logos can go on kits too. Editing a kit, **Start**
   puts the club's colours in the colour picker.
