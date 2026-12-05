@@ -220,12 +220,15 @@ Punts and **AI Tactic Mix** (how often the CPU calls hit-ups, out-the-back plays
 
 - **Half time isn't a full refill.** Players get back part of their missing stamina, based on their fitness rating.
   Unfit forwards start the second half tired.
+- **Tries aren't a free breather.** During the celebration, replay and conversion, players get back only half the
+  stamina the stock game gives them, so high-scoring games wear teams down. The bench recovers as normal.
+- **Contact tires players more on Pro.** Tackles, hit-ups and fends cost more stamina on Pro difficulty.
 - **Position-based overall ratings (OVR).** A prop is rated on defence, carries and offloads, a half on kicking and
   passing, a winger on speed, catching and evasion, all on one scale. Sprint speed now counts (it didn't in stock).
 - **Injury scenes.** Unused concussion and hamstring cutscenes are back, and HIAs have their own.
 - **Golden point** gives back a little stamina, with its own slider.
 - **New sliders:** Game Speed, Pace Spread (how different fast and slow players feel), Acceleration, Fatigue &
-  Pressure Errors and Half-Time Recovery.
+  Pressure Errors, Half-Time Recovery, Try Break Recovery (You and CPU) and Contact Fatigue.
 
 ## Career mode
 
@@ -385,6 +388,8 @@ career to get everything below.
 - **NRL-style scoreboard** with crests, the half, the clock and a tackle counter. Animated try, sin bin, send-off, on
   report and interchange banners, and a TV-style stat banner during play. The player plate, interchange screen,
   penalty choice and team lists are restyled to match. Super League gets a Sky-style board and the NSW Cup gets its own.
+- **More scoreboards to pick from**, including Channel 9, Kayo and a Rugby League Live 4 style board. Choose one
+  under **Scoreboard** in Play Now or in Training Mode's Customise tab.
 - **Versus intro.** Matches open like a TV broadcast: stadium shots, crests flying in, the venue and kick-off time, then
   a team-colour swipe into the sheds.
 - **Coin toss.** The away captain calls, a 3D coin flips (it matches the competition, with HEADS / TAILS on every
@@ -465,7 +470,7 @@ career to get everything below.
 - **New kits:** Catalans Dragons 2027 home and away, Queensland Maroons 2027 home, Bradford Bulls 2027 home and away,
   St Helens 2027 away, Titans 2027 away and heritage, NSW Blues 2027 home (men's and women's), Wigan charity, Cowboys
   away, Hull FC lilac and Giants away, QLD Cup 2026 home and away kits for 14 clubs, York Knights and Melbourne Storm
-  2027 kits, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
+  2027 kits, Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
   jersey in the Kit Library. Fans in the crowd wear the 2027 kits.
 - **Betting sponsors are back** on the stock jerseys, and on the Dolphins, Roosters and Knights 2027 kits.
 - **Team Logo on kits.** The jersey editor's logo picker has a **Team Logo** that puts the club's emblem on the kit
@@ -475,7 +480,8 @@ career to get everything below.
 - **Fixed logos** on a few official kits.
 - **Seven new referee kits** for 2026 (Play Now > Officiating > Referee Jersey).
 - **Nine special balls:** Magic Round, NSW Cup, NRLW and NRL Grand Final, Ashes, Pacific Test, Super League Las
-  Vegas and Magic Weekend, and an RL26 Revamped ball. Career uses them automatically.
+  Vegas and Magic Weekend, and an RL26 Revamped ball. Career uses them automatically. Plus a Fox League supporter
+  ball.
 - **79 balls from the older Rugby League games**, plus the 2020 Perth Nines ball, in the Match Ball list.
 - **96 HD club logos**, with cleaner logo-only NRL emblems and a full-colour Storm.
 - **A cleaner World Cup 2026 logo.**

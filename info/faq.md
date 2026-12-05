@@ -72,6 +72,12 @@ the game folder.
 Open the launcher again. It offers **Resume install**, which carries on from where it stopped. If a newer release is
 out, take the update first, then resume. If it keeps stopping at the same place, send a [bug report](#how-do-i-report-a-bug).
 
+If every install stops straight away with **"index has ... entries, registry expects ..."**, Steam has put the game's
+files back while the Revamp still remembers an earlier install. Close the game and the launcher, run Steam's
+**Verify integrity of game files** for Rugby League 26, then open the Revamp's `_backup` folder (`%LOCALAPPDATA%\RL26Revamp\_backup`,
+or `_backup` in the folder you moved the Revamp to) and delete `added_entries.json`, `added_entries.base.data-0.blobset.pc.bak`
+and every file whose name starts with `entry_`. Leave the folders and other files there. Then install again.
+
 ### My C: drive is full. Can the Revamp go on another drive?
 
 Yes. The Revamp keeps its own files on C: even when the game is on another drive. In the launcher (version 0.0.16 or
