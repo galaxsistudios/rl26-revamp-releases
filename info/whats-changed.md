@@ -311,7 +311,8 @@ career to get everything below.
 - **Start begins the match** from any Match Settings tab or page.
 - **Finals trophies.** Each competition's final uses its real trophy (NSW Cup and both World Cups included), and the
   trophy picker has more to choose from. In World Cup and Pacific finals, both teams walk out together.
-- **Match Ball list** with a 3D preview of each ball, including the ones you design in the Academy.
+- **Match Ball list** with a 3D preview of each ball, split into **Default**, **Modded** and **Custom** tabs
+  (**L1 / R1**). Custom holds the ones you design in the Academy.
 - **Presets.** Press **Square** to save or load your settings, or load a competition's look (NRL, NRLW, NSW Cup,
   Origin, Super League...).
 - **Crowd settings.** Set attendance (0% = an empty ground) and the home / away fan split.
@@ -341,7 +342,8 @@ career to get everything below.
   Defaults), and the right stick spins and zooms the preview.
 - **Uniforms tabs.** Each club's Uniforms list has three tabs (L1 / R1): **PRIMARY KITS**, the **KIT LIBRARY** of older
   kits beyond the 20 slots, and the **FANGEAR LIBRARY**. Press **Square** to duplicate a uniform. **COPY ACADEMY
-  UNIFORM** copies any club's kit into yours, including downloaded ones.
+  UNIFORM** copies any club's kit into yours, including downloaded ones: pick a league, then the club from a grid of
+  logos, then the kit. The celebration viewer's **Jersey** row works the same way.
 - **Share players and teams as files.** Export a player (Square in the player view) or a team (X on the club hub),
   and import players from the Players menu. (Importing teams isn't supported yet.)
 - **Referees & Coaches editor** in the Academy row: edit or create referees and coaches, in the same style as the
@@ -364,8 +366,8 @@ career to get everything below.
 - **Jersey patterns.** 68 extra patterns for tops, shorts and socks in Create Jersey.
 - **Boot designs.** 12 boot designs (player editor > Appearance > Feet > Design). Press **R3** to zoom in on the boots.
 - **Headgear logos.** Up to 4 of your Logo Creator or FanHub logos on headgear (player editor > Appearance >
-  Headgear): move, size, rotate and flip each one, like jersey logos. Sponsor and club emblem pictures don't show on
-  headgear yet.
+  Headgear). The **Placement** row moves each one around the head with both sticks, and you can size, rotate and flip
+  them. Logos stay upright on every headgear. Sponsor and club emblem pictures don't show on headgear yet.
 - **Custom difficulties** can be exported and imported as files (Square).
 - **Clear Academy Data.** Press Y / Triangle on the Academy row to bulk-delete or reset Academy content. It asks first
   and can't be undone.
@@ -374,7 +376,8 @@ career to get everything below.
   games are in its **Legacy**, **Retro** and **Fantasy** tabs.
 - **Animation Viewer** in Extras: play any of the game's animations on players at a ground, choose the players and
   their jerseys, and watch it again as a replay.
-- **Trophy Viewer** in Extras: every trophy on its stand.
+- **Trophy Viewer** in Extras: every trophy sitting on its stand, facing you. The NSW Cup now has its real Knock-On
+  Effect NSW Cup trophy instead of the cricket trophy the game used.
 
 ## Broadcast presentation
 
@@ -388,7 +391,8 @@ career to get everything below.
 - **NRL-style scoreboard** with crests, the half, the clock and a tackle counter. Animated try, sin bin, send-off, on
   report and interchange banners, and a TV-style stat banner during play. The player plate, interchange screen,
   penalty choice and team lists are restyled to match. Super League gets a Sky-style board and the NSW Cup gets its own.
-- **More scoreboards to pick from**, including Channel 9, Kayo and a Rugby League Live 4 style board. Choose one
+- **More scoreboards to pick from**, including Channel 9, Kayo and a Rugby League Live 4 style board (every club's
+  crest is sized to fit). Choose one
   under **Scoreboard** in Play Now or in Training Mode's Customise tab.
 - **Versus intro.** Matches open like a TV broadcast: stadium shots, crests flying in, the venue and kick-off time, then
   a team-colour swipe into the sheds.
@@ -411,7 +415,8 @@ career to get everything below.
   other finals, and sky blue and maroon for State of Origin.
 - **2026 World Cup broadcast graphics.** World Cup matches get the TV scoreboard and a matching HUD.
 - **Ladder logos.** Club logos on the competition ladder (empty in stock).
-- **Loading screen.** Club-colour arrows, bigger crests, the stadium in the background and a spinning ball.
+- **Loading screen.** Club-colour arrows (custom clubs too), bigger crests, the stadium in the background and a
+  spinning ball.
 - **Try celebrations.** Celebrations that shipped but never played are back (including Melbourne Storm players' own,
   with teammates joining in), plus new ones for Hamiso Tabuai-Fidow and Kotoni Staggs. About 225 unused gameplay
   animations are mixed in too.
@@ -425,7 +430,8 @@ career to get everything below.
 - **Try songs** for the Broncos and Roosters.
 - **Classic stadium music.** 20 try and run-out tracks from the older Rugby League games are mixed in with the game's
   own. Club songs still come first.
-- **NRL siren** at half time and full time (UK grounds keep their own).
+- **NRL siren** at half time and full time, right on 00:00 (UK grounds keep their own). The whistle cuts off any
+  referee calls still waiting.
 - **Menu music playlists.** Choose **Non-Copyrighted (Stream Safe)** (the default) or **Copyrighted** footy anthems in
   **Settings > Audio > Manage Music**, and switch tracks on or off.
 
@@ -470,14 +476,16 @@ career to get everything below.
 - **New kits:** Catalans Dragons 2027 home and away, Queensland Maroons 2027 home, Bradford Bulls 2027 home and away,
   St Helens 2027 away, Titans 2027 away and heritage, NSW Blues 2027 home (men's and women's), Wigan charity, Cowboys
   away, Hull FC lilac and Giants away, QLD Cup 2026 home and away kits for 14 clubs, York Knights and Melbourne Storm
-  2027 kits, Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
+  2027 kits, Rabbitohs 2027 home and away, Titans 2027 home and 2026 Indigenous (by Nyo), Broncos, Dragons and
+  Rabbitohs 2026 Indigenous (by Spassa Dazza), Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
   jersey in the Kit Library. Fans in the crowd wear the 2027 kits.
 - **Betting sponsors are back** on the stock jerseys, and on the Dolphins, Roosters and Knights 2027 kits.
 - **Team Logo on kits.** The jersey editor's logo picker has a **Team Logo** that puts the club's emblem on the kit
   and follows it if you change the emblem; sponsor and club emblem logos can go on kits too. Editing a kit, **Start**
   puts the club's colours in the colour picker.
 - **Kit names show their season** ("HOME 2026"), and clubs wear their newest kit by default.
-- **Fixed logos** on a few official kits.
+- **Fixed logos** on a few official kits (including the Titans away and heritage).
+- **Free agents** wear an RL26 Revamped kit.
 - **Seven new referee kits** for 2026 (Play Now > Officiating > Referee Jersey).
 - **Nine special balls:** Magic Round, NSW Cup, NRLW and NRL Grand Final, Ashes, Pacific Test, Super League Las
   Vegas and Magic Weekend, and an RL26 Revamped ball. Career uses them automatically. Plus a Fox League supporter
@@ -497,7 +505,8 @@ career to get everything below.
 - **PlayStation button prompts** if a PlayStation pad is plugged in before you press Play (or choose in the launcher).
 - **Your team's ball** on the main menu, and an **Academy Balls** box.
 - **Version label.** Under the game's version number, the main menu shows which Revamp release you're on.
-- **About RL26 Revamped** in Extras.
+- **About RL26 Revamped** in Extras, with the Revamp's credits, beta testers and content creators.
+- **Join the Discord** in Extras opens the RL26 Revamp Discord invite in your browser.
 
 ## Graphics
 
