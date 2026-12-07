@@ -167,6 +167,8 @@ Wet-Weather Plan, Wind on Kicks and Wind on Goal Kicks.
 - **Referee positioning.** The referee stands on the defensive line at the ruck, keeping about 5 m away when running
   past it, sprints on changeovers, follows line breaks and sets up properly at scrums and goal kicks. Touch judges
   stay on their touchlines. The referee also gives the "last tackle" signal and blows the whistle at every break.
+- **Penalty goals.** The kicking team lines up behind the ball instead of standing level with the kicker, and the touch
+  judges wait behind the posts. After a miss they run back to their touchlines.
 - **Offside team-mates.** Kicking the ball into a team-mate who is in front of the kicker is always a penalty.
 - **Quick tap.** After a penalty that isn't for foul play, you can take a quick tap and play on straight away. The CPU
   takes them too.
@@ -394,6 +396,10 @@ career to get everything below.
 - **More scoreboards to pick from**, including Channel 9, Kayo and a Rugby League Live 4 style board (every club's
   crest is sized to fit). Choose one
   under **Scoreboard** in Play Now or in Training Mode's Customise tab.
+- **The right broadcaster in career.** Career NRL games show the Channel 9 scoreboard in Nine's time slots (Thursday
+  and Friday nights, Sunday afternoon, Saturday nights late in the season, Good Friday, finals and Las Vegas) and the
+  Kayo board otherwise. State of Origin and the Pacific Championship are on Channel 9, and International Tests use the
+  Super League board.
 - **Versus intro.** Matches open like a TV broadcast: stadium shots, crests flying in, the venue and kick-off time, then
   a team-colour swipe into the sheds.
 - **Coin toss.** The away captain calls, a 3D coin flips (it matches the competition, with HEADS / TAILS on every
@@ -401,6 +407,13 @@ career to get everything below.
 - **Grand Final intros.** Club-colour tunnel lights, crowd light shows in team colours, post-fireworks smoke, and a
   choice of RL26's intro, a trailer-style intro or **Rugby League Live 4's tunnel walk**.
 - **Anzac Round.** Both teams walk out together, then line up for the Last Post.
+- **Indigenous Round.** Indigenous Round matches (career fixtures, and Play Now with the Indigenous Round field
+  markings) have their own intro: both teams walk out together to their own music, then line up in a boomerang shape.
+  There's no anthem.
+- **World Cup tunnel.** World Cup teams walk out through their own trophy tunnel with the World Cup logo.
+- **Goal kick camera.** When a conversion or penalty goal leaves the tee, the camera follows the ball from behind the
+  posts, from a different angle each time (between the uprights, either in-goal corner or high above), then cuts to
+  the touch judges' flags.
 - **Bunker decisions.** A logo wipe into the replay, "Decision pending", then a big **TRY** (green) or **NO TRY**
   (red). A try now gets the whistle, the call and a celebration.
 - **Cinematic replays.** New try camera angles (wing, corner post, spidercam), field goal replays, and a celebration
@@ -477,11 +490,12 @@ career to get everything below.
   St Helens 2027 away, Titans 2027 away and heritage, NSW Blues 2027 home (men's and women's), Wigan charity, Cowboys
   away, Hull FC lilac and Giants away, QLD Cup 2026 home and away kits for 14 clubs, York Knights and Melbourne Storm
   2027 kits, Rabbitohs 2027 home and away, Titans 2027 home and 2026 Indigenous (by Nyo), Broncos, Dragons and
-  Rabbitohs 2026 Indigenous (by Spassa Dazza), Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
+  Rabbitohs, Bulldogs and Storm 2026 Indigenous (by Spassa Dazza), Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
   jersey in the Kit Library. Fans in the crowd wear the 2027 kits.
 - **Betting sponsors are back** on the stock jerseys, and on the Dolphins, Roosters and Knights 2027 kits.
 - **Team Logo on kits.** The jersey editor's logo picker has a **Team Logo** that puts the club's emblem on the kit
-  and follows it if you change the emblem; sponsor and club emblem logos can go on kits too. Editing a kit, **Start**
+  and follows it if you change the emblem; sponsor and club emblem logos can go on kits too. Every emblem in the
+  picker works on kits, including the Legacy, Retro, Fantasy and Generic ones. Editing a kit, **Start**
   puts the club's colours in the colour picker.
 - **Kit names show their season** ("HOME 2026"), and clubs wear their newest kit by default.
 - **Fixed logos** on a few official kits (including the Titans away and heritage).
