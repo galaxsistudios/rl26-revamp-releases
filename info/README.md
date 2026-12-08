@@ -63,6 +63,8 @@ New here? Start with [The big ones](whats-changed.md#the-big-ones). It's the two
 - [Can't sign in?](faq.md#i-cant-sign-in-big-ants-servers-are-down)
 - [Restoring a save backup](faq.md#how-do-i-restore-a-backup)
 - [Sending a bug report](faq.md#how-do-i-report-a-bug)
+- [The game started without the Revamp's loader](faq.md#the-launcher-says-the-game-started-without-the-revamps-loader)
+- [Where did the older kits and balls go?](faq.md#where-did-the-older-kits-and-balls-go)
 - [Going back to the stock game](faq.md#how-do-i-go-back-to-the-stock-game)
 
 ---

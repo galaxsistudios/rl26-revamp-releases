@@ -284,7 +284,10 @@ career to get everything below.
 - **2027 squads.** Confirmed 2027 signings, departures and retirements are applied.
 - **International squads** come from the latest game update (Kangaroos, Kumuls, Cedars, Tonga, Kiwi Ferns).
 - **NSW Cup.** The league, its clubs and their real 2026 squads are unlocked, plus 464 reserve-grade players. It shows
-  in Play Now team select and competition mode.
+  in Play Now team select and competition mode. Players sit at the club they really played for in 2026.
+- **Melbourne Storm NSW Cup** joins the NSW Cup as its 14th club, with its 2026 squad and its own home and away kits.
+  In career it's the Storm's feeder club (the Brisbane Tigers are no longer affiliated).
+- **QLD Cup home grounds.** Every QLD Cup club plays at its real home ground instead of Redcliffe.
 - **Women's clubs.** The 2026 women's clubs are unlocked.
 - **One club per team.** The separate "2025" clubs are folded into the 2026 ones, so each team appears once. Their old
   kits come along as "HOME 2025" and so on.
@@ -336,7 +339,10 @@ career to get everything below.
   (every club has one already), and **Screen Pack** picks the look of its stadium screen animations.
 - **LED Customization** (in the Academy row): choose each club's and competition's LED sponsor playlist, and make
   your own animated boards with text, a logo, fonts, colours, scrolling and transitions. Your boards can then be
-  picked like any sponsor.
+  picked like any sponsor. Font mods added in the launcher show up in the board's Font row.
+- **Logo Colour.** One-colour sponsor logos (75 of them) can be recoloured: on jerseys with the **Logo Colour** button
+  in the decal list, on balls in the Ball Designer and on your own LED boards. Pick Original, white, black, a club
+  colour or any colour from the wheel.
 - **Sponsors screen.** Search sponsors, filter the list, and choose the goal and corner post pads.
 - **Logo Creator.** Much better SVG import, and a **Quick Tools** tab.
 - **Jersey editor.** Custom manufacturers, smoother logos and number placement.
@@ -440,6 +446,8 @@ career to get everything below.
 - **Team songs.** Every NRL club has a run-out song and a winning song through the stadium PA. Both teams' songs play
   at Grand Finals, finals, Magic Round and Las Vegas. Turn songs on or off per club in **Settings > Audio > Manage
   Music** (press Square on a row to preview).
+- **Super League songs.** Wakefield, Castleford, Leeds, Warrington, Hull KR, Hull FC and Leigh have their run-out and
+  winning songs. The Eels run out to Enter Sandman.
 - **Try songs** for the Broncos and Roosters.
 - **Classic stadium music.** 20 try and run-out tracks from the older Rugby League games are mixed in with the game's
   own. Club songs still come first.
@@ -460,7 +468,9 @@ career to get everything below.
   Origin and Las Vegas. Pick one in Play Now's Field Markings.
 - **Pitch numbers** in a bold broadcast-style font.
 - **Animated LED boards.** Every sponsor board moves and scrolls, and they follow replays. Each club and competition
-  has its own sponsor playlist, with special boards for Grand Finals, finals, Origin, Magic Round and Las Vegas.
+  has its own sponsor playlist, with special boards for Grand Finals, finals, Origin, Magic Round and Las Vegas. The
+  boards and the big screen are drawn at twice the size, so they're sharp up close at 4K, and Logo Creator / FanHub
+  club logos on them are HD.
 - **Goal post pads.** 84 sponsor pads plus Grand Final and Magic Round pads, more clubs, and red Harvey Norman World
   Cup posts.
 - **Las Vegas (Allegiant Stadium).** Mustard NFL-style posts, black in-goals and Rugby League Las Vegas branding.
@@ -481,8 +491,10 @@ career to get everything below.
 
 ## Kits, balls and logos
 
-- **Hundreds of extra kits.** Every hidden kit that ships with the game is unlocked, plus over 300 older kits (2017 to
-  2024, from Rugby League Live 4 and its kit packs) in the Kit Library.
+- **Hundreds of extra kits.** Every hidden kit that ships with the game is unlocked. The older kits (2017 to 2024,
+  412 of them) are free optional packs: get them from
+  [rl26-revamp-mods](https://github.com/galaxsistudios/rl26-revamp-mods) and add them in the launcher's **Mods...**
+  window, and they appear in the Kit Library. Without the pack, a saved kit copied from one of them shows plain grey.
 - **Community Creations.** Kits made by the community on the FanHub, in the Kit Library under a COMMUNITY CREATIONS
   heading. Each kit is credited to its creator there and on the About page.
 - **Unreleased kits stay hidden** (like the game's new Disruptors and Inferno Pro Team kits) until they're released.
@@ -504,7 +516,9 @@ career to get everything below.
 - **Nine special balls:** Magic Round, NSW Cup, NRLW and NRL Grand Final, Ashes, Pacific Test, Super League Las
   Vegas and Magic Weekend, and an RL26 Revamped ball. Career uses them automatically. Plus a Fox League supporter
   ball.
-- **79 balls from the older Rugby League games**, plus the 2020 Perth Nines ball, in the Match Ball list.
+- **Balls from the older Rugby League games** (79, plus the 2020 Perth Nines ball) are free optional packs in
+  [rl26-revamp-mods](https://github.com/galaxsistudios/rl26-revamp-mods). Add them in the launcher's **Mods...**
+  window and they join the Match Ball list.
 - **96 HD club logos**, with cleaner logo-only NRL emblems and a full-colour Storm.
 - **A cleaner World Cup 2026 logo.**
 
@@ -543,7 +557,13 @@ anything, the Revamp warns you that it may include kits, logos or players other 
 
 Open **Mods...** in the launcher to add other players' work as zips: match balls, emblems, sponsor logos, team and
 referee kits, and fan gear. Add a zip, tick the ones you want and click **Apply**. **Get a template...** gives you a
-starting point to make your own. Only add mods from people you trust.
+starting point to make your own (there's a font template too). Only add mods from people you trust.
+
+- **Font mods** add your own fonts for the LED boards.
+- **Emblem mods** are drawn in HD, so they're sharp on the team loading screen.
+- **Kit mods** can say which of their club's kits (home or away) they copy the numbers and font from.
+- **Season packs.** The older kits and balls live in
+  [rl26-revamp-mods](https://github.com/galaxsistudios/rl26-revamp-mods) as packs you add here.
 
 ## The optional Live animations
 

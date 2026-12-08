@@ -57,7 +57,8 @@ Download **RL26-Revamp-Launcher.exe** from the
 ### Why does the first install take so long?
 
 The Revamp is **built on your PC from your own copy of the game**, so no game files are handed around. The launcher
-downloads about 1.1 GB, then rebuilds textures, kits, crowds, coaches and menus from your game files. Updates are
+downloads about 1.5 GB, then rebuilds textures, kits, crowds, coaches and menus from your game files. A first install
+takes about 45 minutes (since release 0.0.20; it was nearly an hour and a half), and more speed-ups are on the way. Updates are
 much quicker: usually a few minutes. A full reinstall after the first one (Repair, or the update after a Steam game
 update) takes about 11 minutes, because the Revamp keeps what it already built.
 
@@ -225,7 +226,17 @@ Rugby 25 is installed, and **Remove** takes it out again. See
 
 ### Do I need Rugby League Live 4 for the old kits?
 
-No. The older kits come with the Revamp and are in each club's **KIT LIBRARY** (Academy club > Uniforms).
+No. Since release 0.0.20 the older kits (2017 to 2024) and the balls from the older Rugby League games are free
+optional packs, so the main download is smaller. Get the ones you want from
+[rl26-revamp-mods](https://github.com/galaxsistudios/rl26-revamp-mods) (or the Discord's mod-releases channel), then
+in the launcher click **Mods...**, add the zip, tick it and click **Apply**. The kits appear in each club's
+**KIT LIBRARY** (Academy club > Uniforms) and the balls in the Match Ball list.
+
+### Where did the older kits and balls go?
+
+See [the question above](#do-i-need-rugby-league-live-4-for-the-old-kits): they're optional packs since release
+0.0.20. Your saves still load without them. A kit copied from a pack kit shows plain grey and a pack ball falls back to
+the standard ball until you add the pack.
 
 ## Problems
 
@@ -238,6 +249,17 @@ No. The older kits come with the Revamp and are in each club's **KIT LIBRARY** (
 4. Send the zip along with what you did and what went wrong.
 
 Turn Debug Logging back **Off** afterwards. It writes a lot of files.
+
+### The launcher says the game started without the Revamp's loader
+
+The Revamp's loader (`xinput9_1_0.dll` in the game folder) didn't run, so the game started with none of the Revamp's
+game patches, and the Revamp's data can crash it. The usual cause is Windows 11's **Smart App Control**, which blocks
+the loader. Turn it off in **Windows Security > App & browser control > Smart App Control settings > Off**, then
+start the game again. (On some Windows versions it can't be turned back on without resetting Windows.)
+
+If Smart App Control is already off, check overlay tools (MSI Center and similar), **Windows Security > Exploit
+protection > Program settings** for `rugbyleague1.exe`, and your antivirus history. The **Bug report** zip says what
+it found. The warning needs the launcher from release 0.0.20 or later.
 
 ### The game crashed. Where are the crash reports?
 
