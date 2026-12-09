@@ -58,7 +58,7 @@ Download **RL26-Revamp-Launcher.exe** from the
 
 The Revamp is **built on your PC from your own copy of the game**, so no game files are handed around. The launcher
 downloads about 1.5 GB, then rebuilds textures, kits, crowds, coaches and menus from your game files. A first install
-takes about 45 minutes (since release 0.0.20; it was nearly an hour and a half), and more speed-ups are on the way. Updates are
+takes about half an hour (since release 0.0.21; it was nearly an hour and a half before 0.0.20), a bit longer on PCs with fewer CPU cores. Updates are
 much quicker: usually a few minutes. A full reinstall after the first one (Repair, or the update after a Steam game
 update) takes about 11 minutes, because the Revamp keeps what it already built.
 

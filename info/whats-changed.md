@@ -158,8 +158,10 @@ Wet-Weather Plan, Wind on Kicks and Wind on Goal Kicks.
 
 - **Scrums are yours to run.** Pick the position (Square Left / Triangle Middle / Circle Right) within 5 seconds, then
   feed it with **Cross / A** within 10 seconds or concede a penalty. The D-pad picks a scrum play. Players outside the
-  scrum who drift past the offside line give away a penalty, and you can choose to **repack** after one. When the CPU
-  feeds, you pick a defensive stack.
+  scrum who drift past the offside line give away a penalty (CPU defenders creeping past the 5 m line included), and
+  you can choose to **repack** after one. When the CPU feeds, you pick a defensive stack.
+- **No offloads from the ground.** Once a ball carrier is tackled (a knee or their body on the ground), they can't
+  offload any more, whether you or the CPU has the ball.
 - **Knock-on advantage.** After a knock-on, the other team must gain about 3 m or hold the ball for 5 seconds before
   advantage is over (a kick counts too). Tackled short of that: scrum at the knock-on, their feed. Knocking on
   themselves first is a double knock-on and the first one stands. No more instant six-again a second after losing the
@@ -227,6 +229,9 @@ Punts and **AI Tactic Mix** (how often the CPU calls hit-ups, out-the-back plays
 - **Contact tires players more on Pro.** Tackles, hit-ups and fends cost more stamina on Pro difficulty.
 - **Position-based overall ratings (OVR).** A prop is rated on defence, carries and offloads, a half on kicking and
   passing, a winger on speed, catching and evasion, all on one scale. Sprint speed now counts (it didn't in stock).
+- **Realistic player ratings.** Every player's OVR comes from where they rank in their position, their 2026 form and
+  big-game experience (Origin, Tests, grand finals), so the best players stand out without everyone bunching at the
+  top. Promoted clubs like the London Broncos are lifted to Super League level.
 - **Injury scenes.** Unused concussion and hamstring cutscenes are back, and HIAs have their own.
 - **Golden point** gives back a little stamina, with its own slider.
 - **New sliders:** Game Speed, Pace Spread (how different fast and slow players feel), Acceleration, Fatigue &
@@ -281,7 +286,9 @@ career to get everything below.
 ## Competitions and clubs
 
 - **Perth Bears.** The NRL's 18th club, at HBF Park and North Sydney Oval, with a 2027 squad.
-- **2027 squads.** Confirmed 2027 signings, departures and retirements are applied.
+- **2027 squads.** Confirmed 2027 NRL and Super League signings, departures and retirements are applied. Championship,
+  League 1, QLD Cup, NRLW and Women's Super League clubs have their real 2026 squads, and players who played 3 or more
+  games in 2026 but weren't in the game have been added. Start a new career to get the latest squads.
 - **International squads** come from the latest game update (Kangaroos, Kumuls, Cedars, Tonga, Kiwi Ferns).
 - **NSW Cup.** The league, its clubs and their real 2026 squads are unlocked, plus 464 reserve-grade players. It shows
   in Play Now team select and competition mode. Players sit at the club they really played for in 2026.
@@ -297,6 +304,7 @@ career to get everything below.
 - **Coaches.** Every club has a head coach in a club-coloured polo, and both coaches stand on the sideline with the
   occasional reaction close-up. 70 hidden coaches and two female referees (Kasey Badger and Belinda Sharpe) are
   unlocked.
+- **More referees.** Chris Kendall, Tara Jones, James Vella and "The Leaguie" (a 3D face scan) referee matches.
 - **Corrected club colours** for 59 teams (Penrith black and red, Parramatta blue first and so on). They drive the
   scoreboard, loading screen and more.
 - **Corrected stadium names** for 24 grounds.
@@ -304,6 +312,8 @@ career to get everything below.
   and teams name a bench of 6 and use 4 of them.
 - **New head models** for Johnathan Thurston, Darren Lockyer (a free agent you can sign), Mal Meninga (the Perth
   Bears' coach) and Wayne Bennett.
+- **Mathew Galaxsi**, the Revamp's lead, is a free agent you can sign, with a face from a 3D scan, his own hairstyle
+  and a full beard.
 
 ## Play Now
 
@@ -502,7 +512,7 @@ career to get everything below.
   St Helens 2027 away, Titans 2027 away and heritage, NSW Blues 2027 home (men's and women's), Wigan charity, Cowboys
   away, Hull FC lilac and Giants away, QLD Cup 2026 home and away kits for 14 clubs, York Knights and Melbourne Storm
   2027 kits, Rabbitohs 2027 home and away, Titans 2027 home and 2026 Indigenous (by Nyo), Broncos, Dragons and
-  Rabbitohs, Bulldogs and Storm 2026 Indigenous (by Spassa Dazza), Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
+  Rabbitohs, Bulldogs and Storm 2026 Indigenous (by Spassa Dazza), Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, Parramatta Eels 2027 home and away (by Senna), an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
   jersey in the Kit Library. Fans in the crowd wear the 2027 kits.
 - **Betting sponsors are back** on the stock jerseys, and on the Dolphins, Roosters and Knights 2027 kits.
 - **Team Logo on kits.** The jersey editor's logo picker has a **Team Logo** that puts the club's emblem on the kit
@@ -512,7 +522,8 @@ career to get everything below.
 - **Kit names show their season** ("HOME 2026"), and clubs wear their newest kit by default.
 - **Fixed logos** on a few official kits (including the Titans away and heritage).
 - **Free agents** wear an RL26 Revamped kit.
-- **Seven new referee kits** for 2026 (Play Now > Officiating > Referee Jersey).
+- **Seven new referee kits** for 2026 (Play Now > Officiating > Referee Jersey). Female referees wear women's cuts of
+  every referee kit.
 - **Nine special balls:** Magic Round, NSW Cup, NRLW and NRL Grand Final, Ashes, Pacific Test, Super League Las
   Vegas and Magic Weekend, and an RL26 Revamped ball. Career uses them automatically. Plus a Fox League supporter
   ball.
@@ -562,6 +573,8 @@ starting point to make your own (there's a font template too). Only add mods fro
 - **Font mods** add your own fonts for the LED boards.
 - **Emblem mods** are drawn in HD, so they're sharp on the team loading screen.
 - **Kit mods** can say which of their club's kits (home or away) they copy the numbers and font from.
+- **Sponsor mods** with a one-colour logo can be recoloured with **Logo Colour**, like the built-in sponsors. The
+  sponsor template explains how a mod maker turns this on or off.
 - **Season packs.** The older kits and balls live in
   [rl26-revamp-mods](https://github.com/galaxsistudios/rl26-revamp-mods) as packs you add here.
 
@@ -577,6 +590,9 @@ Studios.
   and rolls into touch, anywhere on the field. A roll that drops the ball carrier on their head is illegal: a penalty,
   and the sin bin depending on the tackler's discipline. Set how often they happen with the **Roll Tackles** and
   **Roll Into Touch** sliders in a custom difficulty.
+- **Tackles end like RL26's.** After a big hit the tackle is held as soon as the carrier lands, the long ground
+  wrestles only happen when the tackler holds **Hold Tackle** (holding on too long brings a warning, then a six again),
+  and the slower tackles play at RL26's pace.
 - They work together with the Rugby 25 Expansion.
 - **Remove the animations** takes them out again.
 
