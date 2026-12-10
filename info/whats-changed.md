@@ -354,14 +354,16 @@ career to get everything below.
   in the decal list, on balls in the Ball Designer and on your own LED boards. Pick Original, white, black, a club
   colour or any colour from the wheel.
 - **Sponsors screen.** Search sponsors, filter the list, and choose the goal and corner post pads.
-- **Logo Creator.** Much better SVG import, and a **Quick Tools** tab.
+- **Logo Creator.** Much better SVG import, and a **Quick Tools** tab (including **Opacity For All Layers**, which
+  sets every layer's opacity at once).
 - **Jersey editor.** Custom manufacturers, smoother logos and number placement.
 - **Uniform options.** On PRIMARY KITS, **Start** opens More Options (Export Jersey, Rename, Duplicate, Delete, Set
   Defaults), and the right stick spins and zooms the preview.
 - **Uniforms tabs.** Each club's Uniforms list has three tabs (L1 / R1): **PRIMARY KITS**, the **KIT LIBRARY** of older
   kits beyond the 20 slots, and the **FANGEAR LIBRARY**. Press **Square** to duplicate a uniform. **COPY ACADEMY
   UNIFORM** copies any club's kit into yours, including downloaded ones: pick a league, then the club from a grid of
-  logos, then the kit. The celebration viewer's **Jersey** row works the same way.
+  logos, then the kit. The celebration viewer's **Jersey** row works the same way. Its **Ball Design** row puts the ball
+  you pick (stock, modded or your own Academy ball) in the player's hand.
 - **Share players and teams as files.** Export a player (Square in the player view) or a team (X on the club hub),
   and import players from the Players menu. (Importing teams isn't supported yet.)
 - **Referees & Coaches editor** in the Academy row: edit or create referees and coaches, in the same style as the
@@ -380,7 +382,8 @@ career to get everything below.
 - **Kicking tee colour.** Player editor > Appearance > Accessories > Kicking Tee.
 - **Headgear patterns.** 20 designs on every headgear (lightning, tiger, tribal, camo, flames, Halftone and five from
   Rugby League Live 4), a new **Honeycomb** headgear, and **Fit** sliders to size and place it (player editor >
-  Appearance > Headgear / Pattern).
+  Appearance > Headgear / Pattern). The **Colours** row (Custom or Team) can make the headgear's first two colours
+  follow the club the player is playing for.
 - **Jersey patterns.** 68 extra patterns for tops, shorts and socks in Create Jersey.
 - **Boot designs.** 12 boot designs (player editor > Appearance > Feet > Design). Press **R3** to zoom in on the boots.
 - **Headgear logos.** Up to 4 of your Logo Creator or FanHub logos on headgear (player editor > Appearance >
@@ -401,7 +404,8 @@ career to get everything below.
 
 - **Live 2 Broadcast camera.** An extra Gameplay Camera option, based on Rugby League Live 2's broadcast camera.
 - **Match momentum.** A Momentum tab on the match report shows the game's swings and key events, with a momentum graph
-  during the match.
+  during the match. It works in career too, for matches you play and ones you simulate, and the match report shows
+  the half-time score.
 - **TRY CONFIRMED.** Try replays show a badge in the bottom right.
 - **Try close-ups.** When a try is scored, the camera cuts to close shots of the try scorer and the player who set it
   up, then to the crowd celebrating behind the posts.
