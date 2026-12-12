@@ -142,6 +142,9 @@ kept. **Saves & Academy > Back up now** makes one whenever you like, and those a
 Revamp careers and competitions save **separately** from stock ones. While the Revamp is installed you'll only see
 Revamp saves, and stock saves come back when you revert. Nothing is moved or deleted.
 
+You can keep **30 careers and 30 competitions** with the Revamp (the stock game keeps 10). The game warns you at 25,
+and when you're full it tells you before you start a new one: delete an old save to make room.
+
 The new career features need a **new career**. When a Revamp update changes the career save format, loading an older
 career shows a warning that lists what changed. Starting a new career is the safe choice.
 

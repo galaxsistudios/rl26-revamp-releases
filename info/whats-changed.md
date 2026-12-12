@@ -80,6 +80,7 @@ If you only read one section, read this one.
 - **Quick play-the-ball.** **Press the right trigger** when you're tackled to play the ball quickly (one press is
   enough). It works at any point of the tackle, including the tackle that ends a line break, and the CPU always plays
   it quickly after a line break. Quick and slow play-the-balls now really change speed (a stock bug meant they didn't).
+  The **Quick Play-The-Ball Speed** slider goes up to x4.
 - **Ruck call** (from Rugby League Live 4). While your ball carrier is being tackled, press pass left or right to call
   the nearest team-mate on that side (usually the hooker) in as dummy half. The **Dummy-Half Depth** slider (Misc tab)
   sets how far behind the ruck the dummy half stands.
@@ -119,7 +120,8 @@ If you only read one section, read this one.
 - **Banana chips.** Tap **L1** or **R1** around a chip kick to curl it left or right. Better kickers bend it more, and
   the CPU curls chips too.
 - **Charged chips.** Hold the chip / field goal button: aimed at the posts it's a field goal, anywhere else it charges
-  a chip with a yellow aim line. Past half power the chip goes low and long (about 24 m) for your chaser.
+  a chip with a yellow aim line. Past half power the chip goes low and long (about 28 m) for your chaser. The
+  **Charged Chip Distance** slider scales how far charged chips carry.
 - **Wind.** Wind pushes kicks in the air (some kick types more than others) and affects goal kicks on every
   difficulty, for the CPU as well as you.
 - **Kicker skill matters.** Good kickers get more control, better aim and higher bombs; poor kickers wobble and miss.
@@ -136,8 +138,8 @@ If you only read one section, read this one.
 
 KICKING tab settings: Kick Aim Line, Chip Aim, Kick Skill Effect, Field Goal Aim Assist and Aim Sway, Bomb Height, Bomb
 Max Hang, Cross-Field Zone, Bomb Contesters, Short Kick-Offs And Drop-Outs and how often the CPU uses cross-field kicks,
-two-point field goals and short kicks, plus Banana Chip Curl, AI Banana Chips, Sideways Hold Chips and Flat Long
-Chips. The Misc tab has Wind on Kicks and Wind on Goal Kicks.
+two-point field goals and short kicks, plus Banana Chip Curl, AI Banana Chips, Sideways Hold Chips, Flat Long
+Chips and Charged Chip Distance. The Misc tab has Wind on Kicks and Wind on Goal Kicks.
 
 ## Weather
 
@@ -257,6 +259,12 @@ career to get everything below.
 - **A news desk.** A wrap after every NRL round (scores, upsets, the top 8, streaks, injuries), a star player watch, a
   weekly coach's briefing in the Inbox, 200th and 300th game milestones, and season awards with the Team of the Year.
 - **Teamlist Tuesday.** Your opponent's 1-17 and reserves, in the Inbox.
+- **Match OVR.** The pause menu's Interchange page shows each player's match OVR (after fatigue and boosts) next to
+  their squad OVR, with a BOOST or FATIGUE badge.
+- **Your own league.** Super League and Championship careers run releases, transfers, news and stats on their own
+  league, not the NRL.
+- **Transfer deadline.** Players can't be released after 31 July until the new year. Release Players and Mid-Season
+  Transfers are greyed out while you can't use them.
 - **Fans.** Fan comments in the news feed and a **Fan Pulse** page.
 - **Judiciary.** Players put on report can be fined or suspended, more often for repeat offenders. Each career keeps a
   Judiciary Record.
@@ -403,6 +411,9 @@ career to get everything below.
 ## Broadcast presentation
 
 - **Live 2 Broadcast camera.** An extra Gameplay Camera option, based on Rugby League Live 2's broadcast camera.
+- **Goal Kick Camera.** Settings > Camera (also in the pause menu and the launcher's Match tab) picks the conversion
+  camera: **Original** (RL26's own), **Revamped** (flight shots of the posts, corner and sky), **Classic (RLL3)**, or
+  **Retro Follow** / **Retro Still**, close behind the kicker like the older games.
 - **Match momentum.** A Momentum tab on the match report shows the game's swings and key events, with a momentum graph
   during the match. It works in career too, for matches you play and ones you simulate, and the match report shows
   the half-time score.
