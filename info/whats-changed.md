@@ -77,10 +77,14 @@ If you only read one section, read this one.
   - Receivers run onto the ball, and support runners hold their lines while you wait.
 - **New dummy controls.** While holding a pass button, click **L3** to dummy left or **R3** to dummy right. The old
   dummy still works.
-- **Quick play-the-ball.** **Press the right trigger** when you're tackled to play the ball quickly (one press is
-  enough). It works at any point of the tackle, including the tackle that ends a line break, and the CPU always plays
-  it quickly after a line break. Quick and slow play-the-balls now really change speed (a stock bug meant they didn't).
-  The **Quick Play-The-Ball Speed** slider goes up to x4.
+- **Quick play-the-ball.** While you're being tackled, tap **pass (L1 / R1)**, **sprint (R2)** or **kick (L2)** at
+  least twice to play the ball quickly. More taps make it faster. It works at any point of the tackle, on the fifth
+  tackle and on the tackle that ends a line break, and the CPU always plays it quickly after a line break. The
+  **Quick Play-The-Ball Speed** slider goes up to x4.
+  - **Too many taps can cost you the ball**, mostly when the player is tired or low on discipline. The
+    **Play-The-Ball Errors** slider (Match Flow) changes how often, and 0 turns it off.
+- **Control Settings page** (Settings and the pause menu). Choose which buttons do a quick play-the-ball, see the
+  controls, or go back to the original Rugby League 26 controls in one step.
 - **Ruck call** (from Rugby League Live 4). While your ball carrier is being tackled, press pass left or right to call
   the nearest team-mate on that side (usually the hooker) in as dummy half. The **Dummy-Half Depth** slider (Misc tab)
   sets how far behind the ruck the dummy half stands.
@@ -105,9 +109,14 @@ If you only read one section, read this one.
 - **Fewer CPU scoots.** The CPU dummy half passes far more often instead of scooting at every chance.
 - **Last-tackle warning.** On the opposition's last tackle, the tactics card flashes red: press Down to drop your
   wingers back.
-- **Switching players.** The switch goes to the player nearest the ball carrier and skips offside players. It works
-  while you're sprinting, and your new player's ring is thicker and easier to spot. The offside marker is now a thin
-  ring under the player.
+- **Switching players.** **L1** goes to the defender closest to the ball, **R1** cycles through the closest three, and
+  **L1 + R1** goes to the fullback. It works while you're sprinting or in a tackle, and your new player's ring is
+  thicker and easier to spot. The offside marker is now a thin ring under the player.
+  - The **Player Switching** page (Settings and the pause menu) changes what each button does, or brings back the
+    original or classic switching.
+- **Big hits (R3).** The button works if you press it a little early, big hits can beat a carrier who is driving
+  forward, and a carrier put down by one is held when a defender is there. The **Big Hit Stamina Cost** slider sets how
+  much they take out of the tackler.
 - **Defence tactics reset** to standard when you win the ball or the opposition starts a new set.
 
 ## Kicking
@@ -175,7 +184,8 @@ Wet-Weather Plan, Wind on Kicks and Wind on Goal Kicks.
   judges wait behind the posts. After a miss they run back to their touchlines.
 - **Offside team-mates.** Kicking the ball into a team-mate who is in front of the kicker is always a penalty.
 - **Quick tap.** After a penalty that isn't for foul play, you can take a quick tap and play on straight away. The CPU
-  takes them too.
+  takes them too. The NRL rules apply: only when your team had the ball, not for offside from a kick in general play,
+  and not within 10 metres of the opposition's goal line.
 - **Ruck interference** outside the defending team's 40 m line gives six again, and defenders keep clear of the dummy
   half.
 - **Goal-line contests** are decided before the ball is grounded. Lose one and the ball is jolted loose.
@@ -259,8 +269,8 @@ career to get everything below.
 - **A news desk.** A wrap after every NRL round (scores, upsets, the top 8, streaks, injuries), a star player watch, a
   weekly coach's briefing in the Inbox, 200th and 300th game milestones, and season awards with the Team of the Year.
 - **Teamlist Tuesday.** Your opponent's 1-17 and reserves, in the Inbox.
-- **Match OVR.** The pause menu's Interchange page shows each player's match OVR (after fatigue and boosts) next to
-  their squad OVR, with a BOOST or FATIGUE badge.
+- **Match OVR.** The pause menu's Interchange page shows each player's match OVR next to their squad OVR, and
+  shows when training is what lifted it.
 - **Your own league.** Super League and Championship careers run releases, transfers, news and stats on their own
   league, not the NRL.
 - **Transfer deadline.** Players can't be released after 31 July until the new year. Release Players and Mid-Season
@@ -274,7 +284,8 @@ career to get everything below.
   assigned. Every staff and facility purchase sends a receipt to your Inbox. New careers start facilities at level 2.
 - **Real sponsors.** Sponsor offers come from each club's real partners and its league's sponsors.
 - **Fairer simulated matches.** Simmed games rate players by OVR, so athletic Super League sides and the Perth Bears no
-  longer win most of them. Career training gains are bigger.
+  longer win most of them. Training lifts your team on match day by up to 4 points on any one stat;
+  the launcher's **Training gains** setting changes that.
 - **Salary cap sanctions.** Stay over the cap and you're fined weekly, and eventually the board sacks you.
 - **Feeder clubs and rivals.** NRL rivals are played twice a season, Super League rivals three times.
 - **Random draws and players.** On career setup: Draw (Default / Randomly Generated), Randomize Players (Off / Set
@@ -300,6 +311,7 @@ career to get everything below.
 - **International squads** come from the latest game update (Kangaroos, Kumuls, Cedars, Tonga, Kiwi Ferns).
 - **NSW Cup.** The league, its clubs and their real 2026 squads are unlocked, plus 464 reserve-grade players. It shows
   in Play Now team select and competition mode. Players sit at the club they really played for in 2026.
+  In career, NSW Cup and Queensland Cup teams pick from their own squads, not their NRL club's stars.
 - **Melbourne Storm NSW Cup** joins the NSW Cup as its 14th club, with its 2026 squad and its own home and away kits.
   In career it's the Storm's feeder club (the Brisbane Tigers are no longer affiliated).
 - **QLD Cup home grounds.** Every QLD Cup club plays at its real home ground instead of Redcliffe.
@@ -527,7 +539,7 @@ career to get everything below.
   St Helens 2027 away, Titans 2027 away and heritage, NSW Blues 2027 home (men's and women's), Wigan charity, Cowboys
   away, Hull FC lilac and Giants away, QLD Cup 2026 home and away kits for 14 clubs, York Knights and Melbourne Storm
   2027 kits, Rabbitohs 2027 home and away, Titans 2027 home and 2026 Indigenous (by Nyo), Broncos, Dragons and
-  Rabbitohs, Bulldogs and Storm 2026 Indigenous (by Spassa Dazza), Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, Parramatta Eels 2027 home and away (by Senna), an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
+  Rabbitohs, Bulldogs and Storm 2026 Indigenous (by Spassa Dazza), Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, Parramatta Eels 2027 away (by Senna), Broncos 2027 home, Parramatta Eels 2027 home and Titans 2027 Las Vegas (by TheBanditWombat), Castleford and Wakefield 2027 away, Leeds 2027 away and alternate, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
   jersey in the Kit Library. Fans in the crowd wear the 2027 kits.
 - **Betting sponsors are back** on the stock jerseys, and on the Dolphins, Roosters and Knights 2027 kits.
 - **Team Logo on kits.** The jersey editor's logo picker has a **Team Logo** that puts the club's emblem on the kit

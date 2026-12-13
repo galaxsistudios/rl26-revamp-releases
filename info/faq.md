@@ -88,8 +88,10 @@ device", that's the fix. Choosing C: again moves them back.
 ### How do I update?
 
 Open the launcher. When a new release is out it offers an **Update**: it downloads only the changed files, re-runs
-the steps they affect and backs up your saves first. The launcher checks for releases when it opens, so reopen it to
-see a new one.
+the steps they affect and backs up your saves first. The launcher from release 0.1.2 checks for new releases
+while it's open and tells you when one is out. Older launchers only check when they open, so reopen yours to see a new
+one, or download the newest launcher from the
+[latest release](https://github.com/galaxsistudios/rl26-revamp-releases/releases/latest).
 
 ### Steam updated the game. What do I do?
 
@@ -177,6 +179,7 @@ To play online, use **Revert to vanilla** first.
 | Music, team songs and menu playlists | **Settings > Audio > Manage Music** |
 | Match options (referees, kick-off, ball, markings, crowd) | **Play Now > Match Settings** |
 | Training drills | **Play > Training Mode** |
+| Quick play-the-ball buttons and player switching | **Settings > Control Settings** and **Settings > Player Switching** (also in the pause menu) |
 | Button icons and skipping the intro | The launcher's settings |
 | Live animations, coaches' box, training gains, lighting and more | The launcher: **Settings > Game settings...** (with the game closed) |
 

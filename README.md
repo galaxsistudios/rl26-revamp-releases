@@ -43,7 +43,7 @@ If something goes wrong:
 - **Still stuck?** Ask in the [RL26 Revamp Discord](https://discord.gg/CWkupaeVBz), or send a
   [bug report](info/faq.md#how-do-i-report-a-bug) from the launcher.
 
-The same launcher installs updates (reopen it to see a new one), adds the optional Rugby 25 Expansion if you own
+The same launcher installs updates (it tells you when one is out), adds the optional Rugby 25 Expansion if you own
 Rugby 25, backs up and restores your saves and Academy, and puts the game back to stock with one click
 (**Revert to vanilla**). Online play is switched off while the Revamp is installed: use Revert to vanilla to play
 online.
