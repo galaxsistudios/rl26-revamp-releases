@@ -309,8 +309,8 @@ career to get everything below.
 - **Competition mode.** Custom leagues of up to **30 clubs** (stock 16), plus Pacific Cup, Pacific Bowl, International
   Test and NSW Cup tiles, and randomly generated draws. Each competition has a **Settings** tab for its match visuals
   (field markings, ball, scoreboard and more), and its Match Settings use tabs like Play Now's.
-- **Coaches.** Every club has a head coach in a club-coloured polo, and both coaches stand on the sideline with the
-  occasional reaction close-up. 70 hidden coaches and two female referees (Kasey Badger and Belinda Sharpe) are
+- **Coaches.** Every club has a head coach in a club-coloured polo, and you'll sometimes see
+  them react from the coaches' box after a try, a penalty or a 40/20. 70 hidden coaches and two female referees (Kasey Badger and Belinda Sharpe) are
   unlocked.
 - **More referees.** Chris Kendall, Tara Jones, James Vella and "The Leaguie" (a 3D face scan) referee matches.
 - **Corrected club colours** for 59 teams (Penrith black and red, Parramatta blue first and so on). They drive the
