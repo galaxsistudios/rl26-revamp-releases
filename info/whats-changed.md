@@ -116,8 +116,11 @@ If you only read one section, read this one.
     original or classic switching.
 - **Big hits (R3).** The button works if you press it a little early, big hits can beat a carrier who is driving
   forward, and a carrier put down by one is held when a defender is there. The **Big Hit Stamina Cost** slider sets how
-  much they take out of the tackler.
+  much they take out of the tackler. The hitter tackles the carrier to the ground, the button gives less help from
+  Pro difficulty up, and **Big Hit Button Strength** (Custom Difficulties) sets how strong it is.
 - **Defence tactics reset** to standard when you win the ball or the opposition starts a new set.
+- **D-pad Slide Left / Right** follows the screen on end-on cameras, so left is always your left (Control Settings >
+  Defence Tactics; **Original** keeps the old way).
 
 ## Kicking
 
@@ -320,7 +323,8 @@ career to get everything below.
   kits come along as "HOME 2025" and so on.
 - **Competition mode.** Custom leagues of up to **30 clubs** (stock 16), plus Pacific Cup, Pacific Bowl, International
   Test and NSW Cup tiles, and randomly generated draws. Each competition has a **Settings** tab for its match visuals
-  (field markings, ball, scoreboard and more), and its Match Settings use tabs like Play Now's.
+  (field markings, ball, scoreboard and more), and its Match Settings use tabs like Play Now's. **Play > Competitions**
+  opens the competition hub with your 5 most recent saves.
 - **Coaches.** Every club has a head coach in a club-coloured polo, and you'll sometimes see
   them react from the coaches' box after a try, a penalty or a 40/20. 70 hidden coaches and two female referees (Kasey Badger and Belinda Sharpe) are
   unlocked.
@@ -330,8 +334,12 @@ career to get everything below.
 - **Corrected stadium names** for 24 grounds.
 - **Super League 2027 laws.** From the 2027 season, Super League matches have two-point field goals from 40 m out,
   and teams name a bench of 6 and use 4 of them.
-- **New head models** for Johnathan Thurston, Darren Lockyer (a free agent you can sign), Mal Meninga (the Perth
-  Bears' coach) and Wayne Bennett.
+- **New head models** for Johnathan Thurston, Darren Lockyer (a free agent you can sign), Shaun Johnson, Mal Meninga
+  (the Perth Bears' coach) and Wayne Bennett, and for coaches Craig Bellamy, Ivan Cleary, Kristian Woolf, Josh Hannay,
+  Dean Young, Trent Robinson and Justin Holbrook.
+- **Legends.** Billy Slater, Benji Marshall and Shaun Johnson join Thurston and Lockyer as free agents you can sign.
+  All five are rated on their whole careers: Thurston 96, Lockyer 95 (a five-eighth first), Slater 95, Marshall 93
+  and Johnson 92.
 - **Mathew Galaxsi**, the Revamp's lead, is a free agent you can sign, with a face from a 3D scan, his own hairstyle
   and a full beard.
 
@@ -374,6 +382,13 @@ career to get everything below.
   in the decal list, on balls in the Ball Designer and on your own LED boards. Pick Original, white, black, a club
   colour or any colour from the wheel.
 - **Sponsors screen.** Search sponsors, filter the list, and choose the goal and corner post pads.
+- **Goal & Corner Posts designer.** Design your own post pads and corner posts: colours, and a logo (Logo Creator,
+  emblem, sponsor or either team) with its colour, direction, repeats and size. Pick your designs in Play Now,
+  competition settings and a club's Sponsors.
+- **Modded Players and Modded Coaches tabs.** Every player and coach the Revamp adds is listed on their own tab,
+  marked with a gear after their name.
+- **More emblems.** Big Ant's new Christmas and Pro Team Season 12 emblems are in the emblem picker, each with its own
+  name and colours.
 - **Logo Creator.** Much better SVG import, and a **Quick Tools** tab (including **Opacity For All Layers**, which
   sets every layer's opacity at once).
 - **Jersey editor.** Custom manufacturers, smoother logos and number placement.
@@ -496,8 +511,9 @@ career to get everything below.
 ## Stadiums and the pitch
 
 - **New stadiums.** Adelaide Oval, Forsyth Barr Stadium, Yarrow Stadium, the MCG, Marvel Stadium (roof open or
-  closed) and the Gabba are in Stadium Select, each with its own crowd, pitch-side boards and menu images. The launcher
-  fetches them during the install or update (about 520 MB).
+  closed), the Gabba and BlueBet Stadium (Penrith, built from Rugby League Live 4's Pepper Stadium with today's
+  Panthers logos and fans standing on the hill) are in Stadium Select, each with its own crowd, pitch-side boards and
+  menu images. The launcher fetches them during the install or update (about 550 MB).
 - **Realistic grass.** Broadcast-green turf, winter ryegrass at cold grounds, couch grass in the tropics and tired
   turf at suburban parks.
 - **Field markings.** NRL-style sponsor markings and round branding on the grass, set automatically in career.
@@ -509,7 +525,9 @@ career to get everything below.
   boards and the big screen are drawn at twice the size, so they're sharp up close at 4K, and Logo Creator / FanHub
   club logos on them are HD.
 - **Goal post pads.** 84 sponsor pads plus Grand Final and Magic Round pads, more clubs, and red Harvey Norman World
-  Cup posts.
+  Cup posts. Each competition shows its real post sponsor (Origin, Pacific, World Cup, State Championship, Super
+  League's Magic Weekend and more), Anzac Round and Magic Round use the home club's posts, and you can design your own
+  in the Academy.
 - **Las Vegas (Allegiant Stadium).** Mustard NFL-style posts, black in-goals and Rugby League Las Vegas branding.
 - **Suncorp Stadium.** The roof lights take on the teams' colours at night games.
 - **Sunshine Coast Stadium** is selectable, in an early version of the real ground.
@@ -539,7 +557,7 @@ career to get everything below.
   St Helens 2027 away, Titans 2027 away and heritage, NSW Blues 2027 home (men's and women's), Wigan charity, Cowboys
   away, Hull FC lilac and Giants away, QLD Cup 2026 home and away kits for 14 clubs, York Knights and Melbourne Storm
   2027 kits, Rabbitohs 2027 home and away, Titans 2027 home and 2026 Indigenous (by Nyo), Broncos, Dragons and
-  Rabbitohs, Bulldogs and Storm 2026 Indigenous (by Spassa Dazza), Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, Parramatta Eels 2027 away (by Senna), Broncos 2027 home, Parramatta Eels 2027 home and Titans 2027 Las Vegas (by TheBanditWombat), Castleford and Wakefield 2027 away, Leeds 2027 away and alternate, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
+  Rabbitohs, Bulldogs, Storm, Roosters and Wests Tigers 2026 Indigenous (by Spassa Dazza), Wakefield 2027 home, Leigh 2027 Las Vegas, Hull KR 2027 grey alternate, Parramatta Eels 2027 away (by Senna), Broncos 2027 home, Parramatta Eels 2027 home and Titans 2027 Las Vegas (by TheBanditWombat), Castleford and Wakefield 2027 away, Leeds 2027 away and alternate, an updated Bulldogs 2027 home kit, Broncos Heritage numbers in maroon and gold, and the Rabbitohs 2014 home
   jersey in the Kit Library. Fans in the crowd wear the 2027 kits.
 - **Betting sponsors are back** on the stock jerseys, and on the Dolphins, Roosters and Knights 2027 kits.
 - **Team Logo on kits.** The jersey editor's logo picker has a **Team Logo** that puts the club's emblem on the kit
