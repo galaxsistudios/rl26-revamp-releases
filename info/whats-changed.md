@@ -319,13 +319,15 @@ career to get everything below.
   In career it's the Storm's feeder club (the Brisbane Tigers are no longer affiliated).
 - **QLD Cup home grounds.** Every QLD Cup club plays at its real home ground instead of Redcliffe.
 - **Women's clubs.** The 2026 women's clubs are unlocked.
+- **PNG Chiefs.** The new club, with Joseph Manu, home and away kits, crowd gear, flags and a coach.
 - **One club per team.** The separate "2025" clubs are folded into the 2026 ones, so each team appears once. Their old
   kits come along as "HOME 2025" and so on.
 - **Competition mode.** Custom leagues of up to **30 clubs** (stock 16), plus Pacific Cup, Pacific Bowl, International
   Test and NSW Cup tiles, and randomly generated draws. Each competition has a **Settings** tab for its match visuals
   (field markings, ball, scoreboard and more), and its Match Settings use tabs like Play Now's. **Play > Competitions**
   opens the competition hub with your 5 most recent saves.
-- **Coaches.** Every club has a head coach in a club-coloured polo, and you'll sometimes see
+- **Coaches.** Every club has a head coach in a club-coloured polo (the official club polo for 32 NRL and Super
+  League clubs; the coach list shows each coach in it), and you'll sometimes see
   them react from the coaches' box after a try, a penalty or a 40/20. 70 hidden coaches and two female referees (Kasey Badger and Belinda Sharpe) are
   unlocked.
 - **More referees.** Chris Kendall, Tara Jones, James Vella and "The Leaguie" (a 3D face scan) referee matches.
@@ -336,10 +338,12 @@ career to get everything below.
   and teams name a bench of 6 and use 4 of them.
 - **New head models** for Johnathan Thurston, Darren Lockyer (a free agent you can sign), Shaun Johnson, Mal Meninga
   (the Perth Bears' coach) and Wayne Bennett, and for coaches Craig Bellamy, Ivan Cleary, Kristian Woolf, Josh Hannay,
-  Dean Young, Trent Robinson and Justin Holbrook.
+  Dean Young, Trent Robinson, Justin Holbrook and Andrew Webster. Michael Maguire is bald, like the real coach.
 - **Legends.** Billy Slater, Benji Marshall and Shaun Johnson join Thurston and Lockyer as free agents you can sign.
   All five are rated on their whole careers: Thurston 96, Lockyer 95 (a five-eighth first), Slater 95, Marshall 93
-  and Johnson 92.
+  and Johnson 92. Andrew Johns, Cameron Smith, Cooper Cronk, Greg Inglis and Preston Campbell join them too.
+- **More new players.** Nathan Hindmarsh, Israel Folau, Sonny Bill Williams and Spassa Dazza are free agents you can
+  sign.
 - **Mathew Galaxsi**, the Revamp's lead, is a free agent you can sign, with a face from a 3D scan, his own hairstyle
   and a full beard.
 
@@ -361,6 +365,9 @@ career to get everything below.
 - **Crowd settings.** Set attendance (0% = an empty ground) and the home / away fan split.
 - **Quick team jump.** Press **Start** on the League or Team row to pick from a grid of logos.
 - **Home grounds first.** Stadium Select lists both clubs' home grounds at the top. **R2 / L2** jump between letters.
+- **Stadium Select tabs** (L1 / R1): **Official**, **Revamped**, **Modded** and **Custom**. A tag on each added ground
+  says which game it came from, and every ground has a dusk picture.
+- **Custom team squads.** Custom teams bring 19 players: the **Custom Team Squad 19 / 17** row sets how many.
 
 ## Academy and editing
 
@@ -401,6 +408,10 @@ career to get everything below.
   you pick (stock, modded or your own Academy ball) in the player's hand.
 - **Share players and teams as files.** Export a player (Square in the player view) or a team (X on the club hub),
   and import players from the Players menu. (Importing teams isn't supported yet.)
+- **Create Suite.** The main menu's Academy is split in two: **Academy** keeps the editors (players, teams, referees,
+  coaches, difficulties, leagues) and **Create Suite** holds the design tools (logos, stadiums, posts, referee kits,
+  balls, field markings, sponsors).
+- **Referee Kit Creator** (**Create Suite > Referee Kits**): make referee kits in the jersey editor.
 - **Referees & Coaches editor** in the Academy row: edit or create referees and coaches, in the same style as the
   player editor, with search, clubs and kits. An edited referee or coach replaces the original in the lists.
   Share them as files: press **X** on Edit Referee / Edit Coach to export, or use the **Import / Export** rows on the
@@ -511,9 +522,17 @@ career to get everything below.
 ## Stadiums and the pitch
 
 - **New stadiums.** Adelaide Oval, Forsyth Barr Stadium, Yarrow Stadium, the MCG, Marvel Stadium (roof open or
-  closed), the Gabba and BlueBet Stadium (Penrith, built from Rugby League Live 4's Pepper Stadium with today's
-  Panthers logos and fans standing on the hill) are in Stadium Select, each with its own crowd, pitch-side boards and
-  menu images. The launcher fetches them during the install or update (about 550 MB).
+  closed), the Gabba, BlueBet Stadium (Penrith, built from Rugby League Live 4's Pepper Stadium with today's
+  Panthers logos and fans on its own seats; it replaces the stock Penrith Stadium in career and the pickers),
+  Lincoln Financial Field (by ObligedS, with live camera screens and LED ribbons), Helloworld Stadium (the rebuilt
+  Penrith Stadium, the Panthers' home from 2027) and nine grounds from AFL 23 (Carrara Stadium, Sydney Showground,
+  Princes Park, Cazaly's Stadium, Manuka Oval, Lathlain Park, Kardinia Park, Eureka Stadium and Casey Fields) are in
+  Stadium Select, each with its own crowd, pitch-side boards and menu images. The launcher fetches them during the
+  install or update (about 2.4 GB, in two parts).
+- **Rebuilt grounds.** Sunshine Coast Stadium, Totally Workwear Stadium, AutoNation Sports Field, Rugby Park
+  Rockhampton, North Ipswich Reserve and BB Print Stadium have their own models instead of the shared Suncorp-style
+  bowl.
+- **Live screens** at every new and rebuilt ground, showing the whole picture.
 - **Realistic grass.** Broadcast-green turf, winter ryegrass at cold grounds, couch grass in the tropics and tired
   turf at suburban parks.
 - **Field markings.** NRL-style sponsor markings and round branding on the grass, set automatically in career.
@@ -530,7 +549,6 @@ career to get everything below.
   in the Academy.
 - **Las Vegas (Allegiant Stadium).** Mustard NFL-style posts, black in-goals and Rugby League Las Vegas branding.
 - **Suncorp Stadium.** The roof lights take on the teams' colours at night games.
-- **Sunshine Coast Stadium** is selectable, in an early version of the real ground.
 
 ## Crowds
 
@@ -553,7 +571,9 @@ career to get everything below.
 - **Community Creations.** Kits made by the community on the FanHub, in the Kit Library under a COMMUNITY CREATIONS
   heading. Each kit is credited to its creator there and on the About page.
 - **Unreleased kits stay hidden** (like the game's new Disruptors and Inferno Pro Team kits) until they're released.
-- **New kits:** Catalans Dragons 2027 home and away, Queensland Maroons 2027 home, Bradford Bulls 2027 home and away,
+- **New kits:** Catalans Dragons 2027 home and away, Queensland Maroons 2027 home, Bradford Bulls 2027 home, away (red)
+  and alternate (black hoops), PNG Chiefs home and away, Raiders 2026 Indigenous, Knights 2026 Indigenous (by Spassa
+  Dazza),
   St Helens 2027 away, Titans 2027 away and heritage, NSW Blues 2027 home (men's and women's), Wigan charity, Cowboys
   away, Hull FC lilac and Giants away, QLD Cup 2026 home and away kits for 14 clubs, York Knights and Melbourne Storm
   2027 kits, Rabbitohs 2027 home and away, Titans 2027 home and 2026 Indigenous (by Nyo), Broncos, Dragons and
@@ -580,7 +600,7 @@ career to get everything below.
 
 ## Menus and look
 
-- **New home screen** with four tabs (Play, Academy, Settings, Extras; LB / RB to switch) and a random NRL player in
+- **New home screen** with five tabs (Play, Academy, Create Suite, Settings, Extras; LB / RB to switch) and a random NRL player in
   their club's kit.
 - **Revamp theme.** Flat dark panels and Revamp blue across the menus (your club's colours in career).
 - **New pause menu** with the score and scorers.

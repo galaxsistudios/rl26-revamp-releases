@@ -110,7 +110,7 @@ Release 0.0.14 supports Rugby League 26 version 1.0.6004 (19 November 2026).
 
 ### The update is downloading stadiums. Is that normal?
 
-Yes. The new stadiums are a separate download of about 520 MB that happens during the install or update. You only need it once, until the stadiums change. If your connection drops, run the update again and it picks
+Yes. The new stadiums are a separate download of about 2.4 GB (in two parts) that happens during the install or update. You only need it once, until the stadiums change. If your connection drops, run the update again and it picks
 up where it stopped.
 
 ### I can't sign in: Big Ant's servers are down
